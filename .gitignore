@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+
+# ค่า calibration ดวงตาเฉพาะบุคคล
+calibration_profile.json
